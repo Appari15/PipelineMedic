@@ -1,0 +1,15 @@
+Draft a status update for this incident.
+
+INCIDENT:
+{incident_title}
+
+SEVERITY: {severity}
+AFFECTED_ASSET: {affected_asset}
+ROOT CAUSE: {root_cause}
+STATUS: investigating
+
+Generate a concise Slack-style update:
+1. One sentence summary
+2. Current status
+3. Expected resolution time
+4. Impact statement

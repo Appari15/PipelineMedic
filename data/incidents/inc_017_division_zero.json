@@ -1,0 +1,10 @@
+{
+  "id": "inc_017",
+  "title": "Division by zero in metric",
+  "description": "avg_item_price calculation failing on zero-quantity orders",
+  "severity": "low",
+  "affected_asset": "analytics.fct_orders",
+  "source": "dbt",
+  "created_at": "2026-03-20T19:00:00Z",
+  "raw_log_path": "data/logs/dbt_test_017.log"
+}

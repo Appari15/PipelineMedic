@@ -1,0 +1,10 @@
+{
+  "id": "inc_014",
+  "title": "Timezone conversion error",
+  "description": "order_date timestamps showing wrong timezone in reports",
+  "severity": "medium",
+  "affected_asset": "analytics.fct_orders",
+  "source": "alert",
+  "created_at": "2026-03-20T17:30:00Z",
+  "raw_log_path": "data/logs/airflow_task_014.log"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "inc_019",
+  "title": "Schema changed upstream",
+  "description": "raw_customers added new column without notice",
+  "severity": "low",
+  "affected_asset": "analytics.stg_customers",
+  "source": "alert",
+  "created_at": "2026-03-20T20:00:00Z",
+  "raw_log_path": "data/logs/airflow_task_019.log"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "inc_003",
+  "title": "Late arriving data from source",
+  "description": "raw_orders missing orders from 8AM-9AM window",
+  "severity": "medium",
+  "affected_asset": "analytics.raw_orders",
+  "source": "airflow",
+  "created_at": "2026-03-20T10:00:00Z",
+  "raw_log_path": "data/logs/airflow_task_003.log"
+}

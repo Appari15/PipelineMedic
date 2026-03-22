@@ -1,0 +1,10 @@
+{
+  "id": "inc_013",
+  "title": "Filter condition not applied",
+  "description": "is_active filter missing from dim_customers query",
+  "severity": "medium",
+  "affected_asset": "analytics.dim_customers",
+  "source": "manual",
+  "created_at": "2026-03-20T17:00:00Z",
+  "raw_log_path": "data/logs/query_013.log"
+}

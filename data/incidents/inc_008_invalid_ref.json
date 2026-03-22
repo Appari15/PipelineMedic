@@ -1,0 +1,10 @@
+{
+  "id": "inc_008",
+  "title": "Reference to non-existent column",
+  "description": "dim_customers missing customer_key column",
+  "severity": "high",
+  "affected_asset": "analytics.dim_customers",
+  "source": "dbt",
+  "created_at": "2026-03-20T14:30:00Z",
+  "raw_log_path": "data/logs/dbt_run_008.log"
+}

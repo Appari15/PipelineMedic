@@ -1,0 +1,10 @@
+{
+  "id": "inc_012",
+  "title": "Metric calculation off by 10x",
+  "description": "avg_order_value in rpt_customer_orders seems inflated",
+  "severity": "high",
+  "affected_asset": "analytics.rpt_customer_orders",
+  "source": "manual",
+  "created_at": "2026-03-20T16:30:00Z",
+  "raw_log_path": "data/logs/query_012.log"
+}

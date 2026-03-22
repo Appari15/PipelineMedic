@@ -1,0 +1,62 @@
+x-common-env: &common-env
+  ENVIRONMENT: ${ENVIRONMENT:-local}
+  LOG_LEVEL: ${LOG_LEVEL:-INFO}
+
+services:
+
+  # ── Ollama (local LLM runtime) ────────────────────────
+  ollama:
+    image: ollama/ollama:latest
+    container_name: pipelinemedic-ollama
+    restart: unless-stopped
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_models:/root/.ollama
+
+  # ── FastAPI backend ────────────────────────────────────
+  api:
+    build:
+      context: .
+      dockerfile: infra/api/Dockerfile
+    container_name: pipelinemedic-api
+    restart: unless-stopped
+    depends_on:
+      ollama:
+        condition: service_started
+    environment:
+      <<: *common-env
+      OLLAMA_BASE_URL: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-mistral}
+      OPENMETADATA_URL: http://localhost:8585/api
+      OPENMETADATA_TOKEN: ""
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./apps/api:/app/apps/api
+      - ./agents:/app/agents
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8000/health || exit 1"]
+      interval: 10s
+      retries: 5
+
+  # ── Streamlit UI ───────────────────────────────────────
+  ui:
+    build:
+      context: .
+      dockerfile: infra/streamlit/Dockerfile
+    container_name: pipelinemedic-ui
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      API_BASE_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./apps/ui:/app/apps/ui
+
+volumes:
+  ollama_models:

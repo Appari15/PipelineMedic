@@ -1,0 +1,10 @@
+{
+  "id": "inc_011",
+  "title": "Snapshot drift detected",
+  "description": "Type 2 SCD on dim_customers showing unexpected history",
+  "severity": "medium",
+  "affected_asset": "analytics.dim_customers",
+  "source": "dbt",
+  "created_at": "2026-03-20T16:00:00Z",
+  "raw_log_path": "data/logs/dbt_snapshot_011.log"
+}

@@ -1,0 +1,14 @@
+Based on the following diagnosis, propose a concrete fix plan.
+
+ROOT CAUSE:
+{root_cause}
+
+BLAST RADIUS:
+{blast_radius}
+
+ASSET: {asset}
+
+Respond with:
+1. IMMEDIATE_FIX - Specific SQL or config change to apply now.
+2. PREVENTION - How to prevent this issue in the future.
+3. ROLLBACK_STEPS - If this fix causes issues, how to rollback.

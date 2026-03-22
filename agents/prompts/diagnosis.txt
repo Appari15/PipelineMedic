@@ -1,0 +1,19 @@
+You are diagnosing a data pipeline failure.
+
+ASSET: {asset}
+
+RAW LOG / ERROR:
+{raw_log}
+
+LINEAGE CONTEXT:
+{lineage}
+
+RECENT INCIDENTS ON THIS ASSET OR NEIGHBORS:
+{recent_incidents}
+
+QUESTION: {question}
+
+Respond with:
+1. ROOT CAUSE - one paragraph explaining the most likely root cause.
+2. EVIDENCE - bullet list of signals that support your diagnosis.
+3. CONFIDENCE - low / medium / high with one-line justification.

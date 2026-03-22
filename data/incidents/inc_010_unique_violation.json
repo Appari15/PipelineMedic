@@ -1,0 +1,10 @@
+{
+  "id": "inc_010",
+  "title": "Unique constraint violation",
+  "description": "Duplicate customer_id in dim_customers",
+  "severity": "medium",
+  "affected_asset": "analytics.dim_customers",
+  "source": "alert",
+  "created_at": "2026-03-20T15:30:00Z",
+  "raw_log_path": "data/logs/dbt_test_010.log"
+}

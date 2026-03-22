@@ -1,0 +1,10 @@
+{
+  "id": "inc_020",
+  "title": "Memory exhausted during aggregation",
+  "description": "dbt run out of memory on large fact table join",
+  "severity": "high",
+  "affected_asset": "analytics.fct_order_items",
+  "source": "dbt",
+  "created_at": "2026-03-20T20:30:00Z",
+  "raw_log_path": "data/logs/dbt_run_020.log"
+}
